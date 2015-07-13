@@ -4,6 +4,6 @@
 
 [Release Note](Release Note)
 
-[for Source Code Users](for Source Code Users)
+[Developer Guide](Developer Guide)
 
-[for Service Users](for Service Users)
+[User Guide](User Guide)
