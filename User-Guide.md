@@ -2,9 +2,7 @@
 
 ***
 
-# Quick Start
-[Quick Start](for Service Users)
-
+[Quick Start](Quick Start)
 # Main Features
 ## JavaScript Content Assist
 ## Plugin System for User
