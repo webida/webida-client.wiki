@@ -2,6 +2,15 @@
 
 #### SDK Documentation
 
-* ##### Getting Started
-
-* ##### Inside Webida Client
+* Getting Started
+* Inside Webida Client
+ * Overall Architecture
+ * Plugin System
+ * Pub/Sub System
+ * Part System
+* Webida Client Plugins
+ * webida.editor.code-editor
+ * webida.editor.text-editor
+ * webida.editor.example.svg
+ * webida.editor.example.multi-content
+ * webida.preference
