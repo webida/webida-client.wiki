@@ -1,7 +1,14 @@
-### The Webida SDK developer Wiki
+## The Webida Wiki
 Welcome to the Webida SDK developer wiki.
 Here, you can quickly start with webida sdk right away. also we'll guide you through comprehensive documentation.
-You can leave any [issues](https://github.com/webida/webida-client/issues) if you get troubled with webida sdk. Let's start now.
+You can leave any [issues](https://github.com/webida/webida-client/issues) if you get troubled with webida sdk. Let's dive into now.
 
-#### [English Guide](https://github.com/webida/webida-docs-english/wiki)
-#### [Korean Guide](https://github.com/webida/webida-docs-korean/wiki)
+### The Webida User Guide
+
+* [English Guide](https://github.com/webida/webida-user-guide-english/wiki)
+* [Korean Guide](https://github.com/webida/webida-user-guide-korean/wiki)
+
+### The Webida Developer Guide
+
+* [English Guide](https://github.com/webida/webida-developer-guide-english/wiki)
+* [Korean Guide](https://github.com/webida/webida-developer-guide-korean/wiki)
