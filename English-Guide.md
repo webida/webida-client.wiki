@@ -14,7 +14,7 @@
  * Menu System
 
 #### &nbsp; Webida Client Plugins
- * [webida.editor.code-editor](webida.editor.code-editor)
+ * webida.editor.code-editor
  * webida.editor.text-editor
  * webida.editor.example.svg
  * webida.editor.example.multi-content
