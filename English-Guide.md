@@ -1,18 +1,20 @@
-#### API Reference
+### API Reference
 
-#### SDK Documentation
+***
 
-##### Getting Started
+### SDK Documentation
+
+#### Getting Started
  * Creating a Simple Plugin
  * Creating an Extension Point
 
-##### Inside Webida Client
+#### Inside Webida Client
  * Overall Architecture
  * Plugin System
  * Pub/Sub System
  * Part System
 
-##### Webida Client Plugins
+#### Webida Client Plugins
  * webida.editor.code-editor
  * webida.editor.text-editor
  * webida.editor.example.svg
