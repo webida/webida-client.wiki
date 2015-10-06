@@ -4,4 +4,4 @@ Here, you can quickly start with webida sdk right away. also we'll guide you thr
 You can leave any [issues](https://github.com/webida/webida-client/issues) if you get troubled with webida sdk. Let's start now.
 
 #### [English Guide](https://github.com/webida/webida-docs-english/wiki)
-#### [Korean Guide](Korean Guide)
+#### [Korean Guide](https://github.com/webida/webida-docs-korean/wiki)
