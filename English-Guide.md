@@ -13,6 +13,7 @@
  * Plugin System
  * Pub/Sub System
  * Part System
+ * Menu System
 
 #### Webida Client Plugins
  * webida.editor.code-editor
