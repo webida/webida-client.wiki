@@ -3,6 +3,8 @@
 #### SDK Documentation
 
 ##### Getting Started
+ * Creating a Simple Plugin
+ * Creating an Extension Point
 
 ##### Inside Webida Client
  * Overall Architecture
@@ -16,3 +18,9 @@
  * webida.editor.example.svg
  * webida.editor.example.multi-content
  * webida.preference
+
+##### Contribution Guides
+ * Bug Reports
+ * Documentation
+ * Improvements
+ * New Features
