@@ -5,7 +5,7 @@ You can leave any [issues](https://github.com/webida/webida-client/issues) if yo
 
 ### Change Log
 
-* [[Change Log 1.5.0]]
+* [[Changes in Version 1.5.0]]
 
 ### The Webida User Guide
 
