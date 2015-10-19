@@ -2,7 +2,7 @@
  * prepareComponents() deprecated. use onCreate() instead.
  * Part.CONTENT_READY -> Part.CONTENTS_READY
 
-#### PartViewer.JS
+#### PartViewer.js
  * PartViewer.CONTENT_CHANGE -> PartViewer.CONTENTS_CHANGE
 
 #### webida.notification plugin
