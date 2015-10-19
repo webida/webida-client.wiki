@@ -6,3 +6,7 @@
 
 #### webida.editor.test-editor plugin
  * renamed as 'webida.editor.example.simple-editor'
+
+#### DataSourceRegistry
+ * registerDataSource(DataSource) --> register(DataSource)
+ * unregisterDataSource(DataSource) --> unregister(DataSource)
