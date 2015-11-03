@@ -12,6 +12,7 @@ You can leave any [issues](https://github.com/webida/webida-client/issues) if yo
 
 * [English Guide](https://github.com/webida/webida-developer-guide-english/wiki)
 * [Korean Guide](https://github.com/webida/webida-developer-guide-korean/wiki)
+* [[Roadmap to webida v 2.0]]
 
 ### Change Log
 
