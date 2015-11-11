@@ -2,8 +2,8 @@
 |---|---|---|---|
 |1.1.0|<li>"Open with" for workspace view</li><li>Open file with specific file name</li><li>Extension point for run configuration</li><li>Multiple Languages Syntax Highlight</li><li>Log System</li>|2015.04.06 ~ 2015.05.11|Released|
 |1.1.1|<li>Java(TM) language support</li>|2015.05.12 ~ 2015.06.02|Released|
-|1.2.0|<li><a href="https://github.com/webida/webida-client/blob/master/common/src/webida/plugins/workbench/ui/doc/Readme.md">Inheritance of EditorPart</a>.</li><li>ViewPart introduced (but now applied)</li><li>Terminal plug-in introduced.</li><li>DAO layer (for Server)</li><li>Unit Test Environment.</li>||Released|
-|1.3.0|<li>Bower package management system</li><li>Image viewer plug-in</li><li>MultiViewerEditorPart (for "tabs in a tab")</li><li>Direct codemirror access removed</li><li>A new version of webida.js library</li>|2015.06.30 ~ 2015.07.24|Released|
+|1.2.0|<li><a href="https://github.com/webida/webida-client/blob/master/common/src/webida/plugins/workbench/ui/doc/Readme.md">Inheritance of EditorPart</a>.</li><li>ViewPart introduced (but now applied)</li><li>Terminal plug-in introduced.</li><li>DAO layer (for Server)</li><li>Unit Test Environment.</li>|2015.06.03 ~ 2015.06.19|Released|
+|1.3.0|<li>Bower package management system</li><li>Image viewer plug-in</li><li>MultiViewerEditorPart (for "tabs in a tab")</li><li>Direct codemirror access removed</li><li>A new version of webida.js library</li>|2015.06.29 ~ 2015.07.24|Released|
 |1.4.0|<li>Guest mode</li><li>Opening multiple editors for one file</li><li>Extension point for resource icon</li><li>API for project configuration</li><li>New preference plugin</li><li>Notification View</li><li>Workbench Part System<ul><li>DataSourceRegistry, PartRegistry, PartModelProvider</li><li>MVC : Part, PartModel, PartViewer</li><li>Editor's Life-Cycle Manager</li><li>Infra-structure for Perspective (aka. Page)</li></ul></li>|2015.08.03 ~ 2015.09.14|Released|
 |1.4.1|<li>Bug fixes for 1.4.0</li><li>Search Result View</li><li>MultiContentEditorPart & Example</li><li>PartModel Synchronization & Example</li>|2015.09.14 ~ 2015.09.24|Released|
 |1.5.0|<li>Webida Package Manager introduced</li><li>Calcium (aka yatern) applied</li><li>dashboard split out</li><li>i18n & l10n</li><li>Plugin Manager UI</li>|2015.10.01 ~ 2015.10.24|Released|
@@ -14,6 +14,6 @@
 |1.10.0|<li>Apply Inheritance of ViewPart</li><li>Desktop Version</li>|2016.03||
 |1.11.0|<li>Plugin Development Environment (PDE Package)</li>|2016.04||
 |1.12.0|<li>New UI Management System (Unlimited splits of Layout)</li>|2016.05||
-|1.13.0|<li>New Menu System & Context Manager</li>|2016.06||
+|1.13.0|<li>Java Development Tool (JDT Package)</li><li>New Menu System & Context Manager</li>|2016.06||
 |1.14.0|<li>Removing dependencies between the server and the client</li>|2016.07||
-|2.0.0|~~Version Up after 1.14.0 Release|2016.08||
+|2.0.0|_Version Up after 1.14.0 Release_|2016.08||
