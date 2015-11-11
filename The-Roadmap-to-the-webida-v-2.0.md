@@ -10,10 +10,10 @@
 |__1.6.0__|<li>VM Image for webida</li><li>Graphical Editing Framework - Graphite</li><li>JS Doc generator</li><li>Menu System for Part - Step1</li>|2015.11.02 ~ 2015.11.27|__Running__|
 |1.7.0|<li>Applying Package System<ul><li>Webida Client will be split into Package Repositories</li></ul></li><li>Improving Plugin Manager<ul><li>Plugin Life-cycle</li><li>Referencing between Plugins</li></ul></li><li>API Doc</li><li>Abstraction for Code Editor Viewer</li>|2015.11.30 ~ 2015.12.23||
 |1.8.0|<li>Interface for Resources (File, Workspace, Project)</li><li>Menu System for Part - Step2</li><li>Semantic Versioning for Plugins</li>|2016.01||
-|1.9.0|<li>History for a File Resource</li><li>Local Storage</li><li>Offline Support</li>|2016.02||
+|1.9.0|<li>New Menu System & Context Manager</li><li>Local Storage</li><li>Offline Support</li>|2016.02||
 |1.10.0|<li>Apply Inheritance of ViewPart</li><li>Desktop Version</li>|2016.03||
-|1.11.0|<li>Plugin Development Environment (PDE Package)</li>|2016.04||
+|1.11.0|<li>Plugin Development Environment (PDE Package)</li><li>History for a File Resource</li>|2016.04||
 |1.12.0|<li>New UI Management System (Unlimited splits of Layout)</li>|2016.05||
-|1.13.0|<li>Java Development Tool (JDT Package)</li><li>New Menu System & Context Manager</li>|2016.06||
+|1.13.0|<li>Java Development Tool (JDT Package)</li>|2016.06||
 |1.14.0|<li>Removing dependencies between the server and the client</li>|2016.07||
 |2.0.0|_Version Up after 1.14.0 Release_|2016.08||
