@@ -15,5 +15,5 @@
 |1.11.0|<li>New UI Management System (Unlimited splits of Layout)</li><li>Perspective</li><li>History for a File Resource</li>|2016.04||
 |1.12.0|<li>Plugin Development Environment (PDE Package)</li>|2016.05||
 |1.13.0|<li>Java Development Tool (JDT Package)</li>|2016.06||
-|1.14.0|<li>Removing dependencies between the server and the client</li><li>Plugins for Server</li>|2016.07||
+|1.14.0|<li>Removing dependencies between the server and the client</li><li>Plugins for Server</li><li>Applying Swagger</li>|2016.07||
 |2.0.0|_Version Up after 1.14.0 Release_|2016.08||
