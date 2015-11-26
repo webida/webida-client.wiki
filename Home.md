@@ -17,3 +17,4 @@ You can leave any [issues](https://github.com/webida/webida-client/issues) if yo
 ### Change Log
 
 * [[Change Log 1.5.0]]
+* [[Change Log 1.6.0]]
